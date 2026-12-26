@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Home</title>
+  <link rel="stylesheet" href="Photaint.css">
+  <link rel="icon" href="../wth.ico">
+</head>
+
+<body>
+
+  <h1 class="Welcome" onclick="home()">Photaint.wh<span style="font-size: 25px;">1.4Beta</span></h1>
+
+  <label class="bmb">
+    <input type="checkbox" hidden>
+    <img src="../img/them. img.png" id="themeToggle">
+  </label>
+
+  <div class="app">
+    <!-- верхняя панель: размер холста и скачивание -->
+    <div class="toppanel">
+        <label>Ширина <input type="number" id="canvasWidth" min="50" max="2000" value="500"></label>
+        <label>Высота <input type="number" id="canvasHeight" min="50" max="2000" value="400"></label>
+        <button type="button" id="resize">Применить</button>
+        <button type="button" id="download">⬇ Скачать PNG</button>
+    </div>
+
+    <div class="stage">
+        <canvas id="canvas" width="500" height="400"></canvas>
+    </div>
+
+    <div class="toolbox">
+        <button type="button" class="tool active" id="brush" title="Кисть">✏️</button>
+        <button type="button" class="tool" id="fill" title="Заливка">🪣</button>
+        <button type="button" class="tool" id="eraser" title="Ластик">🧽</button>
+        <button type="button" id="decrease">-</button>
+        <span id="size">10</span>
+        <button type="button" id="increase">+</button>
+        <input type="color" id="color">
+        <button type="button" id="clear" title="Очистить">X</button>
+    </div>
+</div>
+  
+  <script src="Photaint.js"></script>
+
+</body>
+</html>

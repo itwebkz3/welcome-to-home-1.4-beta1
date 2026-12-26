@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Home</title>
+  <link rel="stylesheet" href="32d.css">
+  <link rel="icon" href="../wth.ico">
+</head>
+
+<body>
+
+ <div class="Welcome">
+    <h1 onclick="home()">Welcome to home<span class="version">1.4Beta</span></h1>
+
+  <label class="bmb">
+    <input type="checkbox" hidden>
+    <img src="../img/them. img.png" id="themeToggle" width="44px" height="45px">
+  </label>
+  </div>
+
+  <ul class="border32d">
+    <h1 style="font-family: Arial, sans-serif;">3.2D/Anime</h1>
+    <li><a href="#1" class="e"><h2>3D</h2></a></li>
+    <div class="element"></div>
+    <li><a href="#2" class="e"><h2>2D</h2></a></li>
+    <div class="element"></div>
+    <li><a href="#3" class="e"><h2>Чем отличается 3D от 2D?</h2></a></li>
+    <div class="element"></div>
+    <li><a href="#4" class="e"><h2>Аниме</h2></a></li>
+    <div class="element"></div>
+    <li><a href="#5" class="e"><h2>Анимация</h2></a></li>
+  </ul>
+  
+  <h1 style="font-family: Arial, sans-serif;">3D/2D</h1>
+
+  <div class="slider" id="slider">
+    <span class="close">&times;</span>
+
+    <button class="prev">&#10094;</button>
+
+    <img id="slider-image" src="" alt="">
+
+    <button class="next">&#10095;</button>
+  </div>
+
+  <article class="myArticle">
+  <h2 class="border" id="1">
+  <button class="copyBtn btn" data-target="text1">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text1">
+    3D- это раздел компьютерной графики, посвящённый методам создания изображений или видео путём моделирования объектов в трёх измерениях. 
+    3D-модели́рование — процесс создания трёхмерной модели объекта. 
+    Задача 3D-моделирования разработать зрительный объёмный образ желаемого объекта.
+    У 3D три направления это Ширина (x) Длина(y) и Высота (z).
+  </span>
+  </h2>
+  <div class="img">
+    <img class="imgone preview photo" src="https://images.twinkl.co.uk/tw1n/image/private/t_630/u/ux/3d-shapes_ver_1.png">
+    <img class="imgone preview photo" src="https://www.3dnatives.com/es/wp-content/uploads/sites/4/sculptris.jpg">
+    <img class="imgone preview photo" src="https://www.livehome3d.com/assets/img/social/free-3d-modeling-software.png">
+    <br>
+    <img class="imgone preview photo" src="https://i.ytimg.com/vi/MzgZn3dgCcc/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBAdPKiVzK_P3Swaenv3Hm2J2A-rw">
+    <img class="imgone preview photo" src="https://3dstudio.co/wp-content/uploads/2022/02/what-is-a-polygon-mesh.jpg">
+    <img class="imgone preview photo" src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/3d/web/images/3d-portal-top-background.png?w=1280&h=720&fit=clip&crop=faces%2Cfocalpoint">
+  </div>
+  </article>
+
+  <br>
+  <br>
+
+  <article class="myArticle">
+  <h2 class="border" id="2">
+  <button class="copyBtn btn" data-target="text2">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text2">
+    2D- это объекты или изображения, существующие в двух измерениях: ширине и высоте, без глубины, что делает их плоскими
+  </span>
+  </h2>
+  <div class="img">
+    <img class="imgone preview photo" src="https://skillbox.ru/upload/setka_images/13521003102024_b96f49b701f581862428f9c58e1a46c731d0aa89.jpg">
+    <img class="imgone preview photo" src="https://www.clipstudio.net/wp-content/uploads/2025/10/Banner.jpg">
+    <img class="imgone preview photo" src="https://images.twinkl.co.uk/tw1n/image/private/t_630/u/ux/2d-shapes_ver_1.png">
+    <br>
+    <img class="imgone preview photo" src="https://images-prod.dazeddigital.com/355/azure/dazed-prod/1200/9/1209765.jpeg">
+    <img class="imgone preview photo" src="https://www.topmarks.co.uk/media/games/shape-reveal/screenshot.webp">
+    <img class="imgone preview photo" src="https://static.rfstat.com/bloggers_folders/user_2591565/my_media/2D-animation/895a535b-f734-4f7d-ac06-f6332fb96909.gif">
+  </div>
+  </article>
+
+  <br>
+  <br>
+
+  <article class="myArticle">
+  <h1 style="font-family: Arial, sans-serif;">Чем отличается 3D от 2D?</h1>
+  <h2 class="border" id="3">
+  <button class="copyBtn btn" data-target="text3">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text3">
+    Основное отличие 2D от 3D в наличии третьего измерения – глубины (оси Z): 2D-графика плоская, имеет только ширину и высоту (X, Y) и выглядит как рисунок или чертеж, в то время как 3D-графика объемная, содержит глубину, позволяя вращать объекты и рассматривать их с разных ракурсов, что создает иллюзию реальности, как в фильмах или современных играх. 
+  </span>
+  </h2>
+  <div class="img">
+    <img class="imgone preview photo" src="https://dreamfarmstudios.com/wp-content/uploads/2021/04/2d-vs-3d-graphics-800x450.jpg">
+    <img class="imgone preview photo" src="https://flearningstudio.com/wp-content/uploads/2024/06/2d-vs-3d-animation.jpg">
+    <img class="imgone preview photo" src="https://www.mathnasium.com/storage/app/media/uploaded-files/1559/Three%20Dimensions-77174.webp">
+    <br>
+    <img class="imgone preview photo" src="https://www.hugeimpact.com/wp-content/uploads/2013/11/2d-and-3d-animation-mario.jpg">
+    <img class="imgone preview photo" src="https://techdifferences.com/wp-content/uploads/2019/10/introimage.jpg">
+    <img class="imgone preview photo" src="https://www.vidmore.com/images/2024/04/2d-vs-3d-s-1200x681.jpg">
+  </div>
+  </article>
+
+  <br>
+  <br>
+
+  <article class="myArticle">
+  <h1 style="font-family: Arial, sans-serif;" id="4">Аниме</h1>
+  <h2 class="border">
+  <button class="copyBtn btn" data-target="text3">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text3">
+    Аниме - это японская мультипликация. В отличие от мультфильмов других стран, предназначенных в основном для детской аудитории, бо́льшая часть выпускаемого аниме рассчитана на подростковую и взрослую аудитории, и во многом за счёт этого имеет большую популярность в мире. Аниме отличается характерной манерой отрисовки персонажей и фонов. Выпускается в форме телевизионных сериалов, а также фильмов, распространяемых на видеоносителях или предназначенных для кинопоказа. Сюжеты отличаются большим разнообразием персонажей, времён, жанров и стилей.
+  </span>
+  </h2>
+  <div class="img">
+    <img class="imgone preview photo" src="https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/07/03/1783036236023_shonen-anime-17830022176251617620895.png">
+    <img class="imgone preview photo" src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Flag_of_Japan.svg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original">
+    <img class="imgone preview photo" src="https://assets.newsweek.com/wp-content/uploads/2025/08/920102-my-hero-academia-anime-midoriya.jpg?w=1600&quality=80&webp=1">
+    <br>
+    <img class="imgone preview photo" src="https://cs13.pikabu.ru/post_img/big/2024/01/17/10/1705509316156875996.png">
+    <img class="imgone preview photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO6O2AbVJ4T_tYdahLpMOGR0MxqB73zkxX7EoqYJuoiZ9W3g1tKmAKZAgV&s=10">
+    <img class="imgone preview photo" src="https://i.ytimg.com/vi/k6TZURL_3mo/maxresdefault.jpg">
+  </div>
+  </article>
+
+  <br>
+  <br>
+
+  <article class="myArticle">
+  <h1 style="font-family: Arial, sans-serif;" id="5">Анимация</h1>
+  <h2 class="border">
+  <button class="copyBtn btn" data-target="text3">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text3">
+    Анимация - это технические приёмы создания иллюзии движущихся изображений (движения и/или изменения формы объектов — морфинга) с помощью последовательности неподвижных изображений (кадров), сменяющих друг друга с большой частотой (от 12 кадров в секунду для рисованной анимации до 30 кадров в секунду для компьютерной).
+    Анимационное кино, наряду с игровым, является разновидностью художественного кино.
+  </span>
+  </h2>
+  <div class="img">
+    <img class="imgone preview photo" src="https://habrastorage.org/webt/8d/zu/q9/8dzuq9kimltlgkleohxzsj1xykw.png">
+    <img class="imgone preview photo" src="https://gb.ru/blog/wp-content/uploads/2022/03/1-9.jpg.webp">
+    <img class="imgone preview photo" src="https://images.jifo.co/51816691_1604517626701.png">
+    <br>
+    <img class="imgone preview photo" src="https://timeweb.com/media/articles/0001/08/thumb_7469_articles_standart.png">
+    <img class="imgone preview photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNALXxqJSE8iw-UDMrhAdBg7fxH1zZM5dKHKbBnAGrem4tSor6fRSS9UE&s=10">
+    <img class="imgone preview photo" src="https://static.tildacdn.com/tild6536-3962-4136-a665-396461633761/1664508850_1-beolin-.jpg">
+  </div>
+  </article>
+  
+  <button onclick="home()" class="buttonmenu">Home</button>
+
+  <div class="go-back">▲</div>
+  
+  <script src="32d.js"></script>
+
+</body>
+</html>

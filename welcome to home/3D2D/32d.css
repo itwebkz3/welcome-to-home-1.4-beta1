@@ -1,0 +1,499 @@
+:root { 
+    --bg-color: white; 
+    --text-color: black; 
+    --button-bg: white; 
+    --button-color: black;
+    --box-shadow: 0 7px 15px black;
+    --box-shado-hover: 0 20px 30px black;
+    --background: linear-gradient(#ffffff 0%, #f5f5f5 48%, #dcdcdc 52%, #f0f0f0 100%);
+} 
+ 
+.dark-theme { 
+    --bg-color: #121212; 
+    --text-color: white; 
+    --button-bg: #121212; 
+    --button-color: white; 
+    --box-shadow: 0 7px 15px gray;
+    --box-shado-hover: 0 20px 30px gray;
+    --background: linear-gradient(#4a4a4a 0%, #1f1f1f 48%, #000000 52%, #151515 100%);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: 0.3s;
+}
+
+.person {
+  display: none;
+}
+
+.person:target-text {
+  display: block;
+}
+
+.group-btn {
+  padding: 12px 24px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.group-btn:hover {
+  background: #ddd;
+}
+
+.group-btn.active {
+  background: #333;
+  color: #fff;
+}
+
+.btn {
+    border: solid;
+    border-radius: 100px;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    -webkit-user-select: none;  
+    -moz-user-select: none;     
+    -ms-user-select: none;      
+    user-select: none;
+    transition: 0.4s ease;
+    background: var(--background);
+
+    background-color: var(--button-bg);
+    color: var(--button-color);
+}
+
+.btn:hover {
+    transition: 0.4s ease;
+    background: red;
+    transform: scale(1.1);
+}
+
+.bmb{
+    position: absolute;
+    top: 5px;
+    font-size: 20px;
+    right: 20px; 
+    width: 55px;
+    height: 50px;
+    -webkit-user-select: none;  
+    -moz-user-select: none;     
+    -ms-user-select: none;      
+    user-select: none;
+}
+
+.bmb img { 
+    translate: -5px; 
+    transition: .4s; 
+}
+
+.bmb :checked + img {
+     rotate: 180deg; 
+}
+
+.Welcome {
+    border: solid;
+    border-radius: 10px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    box-sizing: border-box;
+    z-index: 1000;
+    -webkit-user-select: none;  
+    -moz-user-select: none;     
+    -ms-user-select: none;      
+    user-select: none;
+    box-shadow: var(--box-shadow);
+    background: var(--background);
+
+    background-color: var(--button-bg);
+    color: var(--button-color);
+}
+
+.Welcome h1 {
+    margin: 2px 5px;
+    font-size: 50px;
+    font-family: Arial, sans-serif;
+    -webkit-user-select: none;  
+    -moz-user-select: none;     
+    -ms-user-select: none;      
+    user-select: none;
+    -webkit-user-select: none;  
+    -moz-user-select: none;     
+    -ms-user-select: none;      
+    user-select: none;
+}
+
+.version {
+   font-size: 25px;
+}
+
+.pldescreption{
+    border: solid 5px;
+    border-radius: 5px;
+}
+
+.pl10group{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.pl10game{
+    border: solid 5px;
+    border-radius: 10px;
+    font-size: 20px;
+    width: 145px;
+    height: 250px;
+    box-shadow: var(--box-shadow);
+}
+
+.pl10title {
+    font-family: Arial, sans-serif;
+}
+
+.programmword{
+    border: solid 5px;
+    border-radius: 5px;
+}
+
+.buttonmenu{
+    font-size: 30px;
+    position: absolute;
+    right: 20px;
+    border: solid;
+    border-radius: 20px;
+    background-color: white;
+    transition: transform 0.3s ease;
+    box-shadow: var(--box-shadow);
+    background: var(--background);
+
+    background-color: var(--button-bg);
+    color: var(--button-color);
+}
+
+.buttonmenu:hover {
+    transition: 0.3s ease;
+    color: red;
+    transform: scale(1.1);
+    box-shadow: var(--box-shado-hover);
+}
+
+.border {
+    border: solid;
+    border-radius: 7px;
+    box-shadow: var(--box-shadow);
+    font-family: monospace;
+    font-size: 25px;
+}
+
+.border32d {
+    border: solid 5px;
+    border-radius: 5px;
+    width: 350px;
+    box-shadow: var(--box-shadow);
+}
+
+.textstyle {
+    box-shadow: var(--box-shadow);
+    font-family: monospace;
+}
+
+.img {
+    border: solid 5px;
+    border-radius: 5px;
+    background-color: black;
+    width: 458px;
+    height: 204px;
+    transition: 0.4s ease;
+    box-shadow: var(--box-shadow);
+
+    background-color: var(--text-color);
+}
+
+.photo {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.imgone:hover{
+    transition: 0.4s ease;
+    background-color: red;
+    transform: scale(1.1);
+}
+
+.buttonpro {
+    border: solid;
+    border-radius: 20px;
+    background-color: white;
+    transition: transform 0.4s ease;
+
+    background-color: var(--button-bg);
+    color: var(--button-color);
+}
+
+.buttonpro:hover {
+    transition: 0.4s ease;
+    background-color: grey;
+    transform: scale(1.1);
+}
+
+.catalogprogramm{
+    border: solid;
+    border-radius: 10px;
+    width: 200px;
+    font-size: 26px;
+}
+
+.container {
+  display: flex;          
+  align-items: center;    
+  gap: 20px;             
+}
+
+.center-text {
+    text-align: center;
+}
+
+.e {
+    color: red;
+    font-family: Arial, sans-serif;
+    display: inline-block;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.e:hover{
+    transition: 0.3s ease;
+    transform: scale(1.1);
+}
+
+.e:visited {
+    color: brown;
+}
+
+.element {
+    border-bottom: 2px solid;
+    color: black;
+
+    color: var(--button-color);
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:50px;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:250px;
+    height:170px;
+    object-fit:cover;
+    cursor:pointer;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.slider{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.9);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index: 9999;
+}
+
+.slider.active{
+    display:flex;
+}
+
+.slider img{
+    max-width:80%;
+    max-height:80%;
+    border-radius:10px;
+}
+
+.close{
+    position:absolute;
+    top:20px;
+    right:40px;
+    color:white;
+    font-size:45px;
+    cursor:pointer;
+}
+
+.prev,
+.next{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:45px;
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+    padding:20px;
+}
+
+.prev{
+    left:30px;
+}
+
+.next{
+    right:30px;
+}
+
+.prev:hover,
+.next:hover,
+.close:hover{
+    color: red;
+}
+
+.go-back{
+    position: fixed;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 30px;
+    cursor: pointer;
+    border: solid;
+    border-radius: 100px;
+    background-color: white;
+    color: black;
+    display: none;
+    transition: 0.3s ease;
+
+    background-color: var(--button-bg);
+    color: var(--button-color);
+}
+
+.go-back:hover {
+    transition: 0.3s ease;
+    background-color: red;
+}
+
+.go-back--show {
+    display: block;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        margin: 8px;
+        overflow-x: hidden;
+    }
+
+    /* Заголовок */
+    .Welcome {
+        font-size: 10px;
+        height: 40px;
+    }
+
+    .Welcome h1 {
+      margin: -1px 5px;
+      font-size: 25px;
+    }
+
+    .version {
+      font-size: 10px;
+    }
+
+    .bmb {
+        width: 30px;
+        height: 30px;
+        font-size: 15px !important;
+        position: absolute;
+        top: 1.0%;
+        right: 10px;
+    }
+
+    .bmb img { 
+      width: 25px; 
+      height: 25px;
+    }
+
+    /* Описание */
+    .pldescreption {
+        width: 100%;
+        box-sizing: border-box;
+        overflow-wrap: break-word;
+    }
+
+    /* Группа карточек/таблиц */
+    .pl10group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Карточки */
+    .pl10game {
+        box-sizing: border-box;
+        width: 145px;
+        height: 250px;
+        flex-shrink: 0;
+    }
+
+    .pl10column {
+        font-size: 10px;
+    }
+
+    .catalogprogramm {
+        width: 120px;
+        font-size: 15px;
+    }
+
+    .img {
+        width: 358px;
+        max-width: 458px;
+        height: 144px;
+        max-height: 204px;
+        box-sizing: border-box;
+        object-fit: contain;
+    }
+
+    .photo {
+        width: 113px;
+        height: 65px;
+    }
+
+    .container {
+    flex-direction: column; /* Элементы встают друг под друга (картинка сверху) */
+    align-items: center;    /* Выравниваем картинку и текст по центру (по желанию) */
+  }
+  
+  /* Делаем картинку адаптивной, чтобы она не вылезала за экраны маленьких телефонов */
+  .container img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .border32d {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}

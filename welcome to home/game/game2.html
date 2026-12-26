@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Змейка</title>
+<link rel="icon" href="../wth.ico">
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: #14241a; color: #fff; font-family: system-ui, sans-serif; }
+  h1 { margin: 0; }
+  canvas { width: min(400px, 92vw, 50vh); aspect-ratio: 1; background: #f4f1e4; border-radius: 12px; touch-action: none; }
+  button { padding: 10px 28px; font-size: 18px; border: 0; border-radius: 30px; background: #e63946; color: #fff; cursor: pointer; }
+  #pad { display: grid; grid-template-columns: repeat(3, 64px); gap: 6px; }
+  #pad button { padding: 0; height: 52px; border-radius: 12px; background: #2a9d5c; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+  [data-key=ArrowUp] { grid-column: 2; }
+  [data-key=ArrowLeft] { grid-column: 1; }
+</style>
+</head>
+<body>
+  <h1>🐍 Змейка</h1>
+  <div id="info">Очки: 0</div>
+  <canvas id="c" width="400" height="400"></canvas>
+  <button id="btn">Играть</button>
+  <div id="pad">
+    <button data-key="ArrowUp">▲</button>
+    <button data-key="ArrowLeft">◀</button>
+    <button data-key="ArrowDown">▼</button>
+    <button data-key="ArrowRight">▶</button>
+  </div>
+  <div>Кнопки, стрелки или свайп по полю</div>
+
+<button onclick="home()" class="buttonmenu">Menu</button>
+
+<script>
+
+function home()
+{
+    window.location.href="minigames.html";
+}
+
+  const c = document.getElementById('c'), ctx = c.getContext('2d');
+  const info = document.getElementById('info'), btn = document.getElementById('btn');
+  const N = 20, S = c.width / N;
+  const DIRS = { ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] };
+  let snake, dir, queue, food, score, timer;
+
+  function placeFood() {
+    const free = [];
+    for (let x = 0; x < N; x++)
+      for (let y = 0; y < N; y++)
+        if (!snake.some(p => p[0] === x && p[1] === y)) free.push([x, y]);
+    food = free[Math.floor(Math.random() * free.length)];
+  }
+
+  function cell(p, color) {
+    ctx.fillStyle = color;
+    ctx.fillRect(p[0] * S + 1, p[1] * S + 1, S - 2, S - 2);
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, c.width, c.height);
+    if (food) cell(food, '#e63946');
+    snake.forEach((p, i) => cell(p, i ? '#2a9d5c' : '#14633a'));
+  }
+
+  function step() {
+    if (queue.length) dir = queue.shift();
+    const head = [snake[0][0] + dir[0], snake[0][1] + dir[1]];
+    const eat = head[0] === food[0] && head[1] === food[1];
+    const body = eat ? snake : snake.slice(0, -1);
+    const crash = head[0] < 0 || head[1] < 0 || head[0] >= N || head[1] >= N ||
+      body.some(p => p[0] === head[0] && p[1] === head[1]);
+    if (crash) return end('Игра окончена. Очки: ' + score);
+
+    snake.unshift(head);
+    if (eat) {
+      score++;
+      info.textContent = 'Очки: ' + score;
+      placeFood();
+      if (!food) { draw(); return end('Победа! Очки: ' + score); }
+    } else snake.pop();
+    draw();
+    timer = setTimeout(step, Math.max(70, 160 - score * 4));
+  }
+
+  function end(text) {
+    info.textContent = text;
+    btn.textContent = 'Ещё раз';
+  }
+
+  function start() {
+    clearTimeout(timer);
+    snake = [[5, 10], [4, 10], [3, 10]];
+    dir = [1, 0];
+    queue = [];
+    score = 0;
+    info.textContent = 'Очки: 0';
+    btn.blur();
+    placeFood();
+    draw();
+    timer = setTimeout(step, 160);
+  }
+
+  function turn(d) {
+    if (!dir) return;
+    const last = queue.length ? queue[queue.length - 1] : dir;
+    const same = d[0] === last[0] && d[1] === last[1];
+    const back = d[0] === -last[0] && d[1] === -last[1];
+    if (!same && !back && queue.length < 2) queue.push(d);
+  }
+
+  addEventListener('keydown', e => {
+    if (DIRS[e.key]) { e.preventDefault(); turn(DIRS[e.key]); }
+  });
+
+  let touch;
+  c.addEventListener('pointerdown', e => touch = [e.clientX, e.clientY]);
+  c.addEventListener('pointerup', e => {
+    if (!touch) return;
+    const dx = e.clientX - touch[0], dy = e.clientY - touch[1];
+    if (Math.max(Math.abs(dx), Math.abs(dy)) < 20) return;
+    turn(Math.abs(dx) > Math.abs(dy) ? [Math.sign(dx), 0] : [0, Math.sign(dy)]);
+  });
+
+  document.querySelectorAll('#pad button').forEach(b =>
+    b.addEventListener('pointerdown', () => turn(DIRS[b.dataset.key])));
+
+  btn.addEventListener('click', start);
+</script>
+</body>
+</html>

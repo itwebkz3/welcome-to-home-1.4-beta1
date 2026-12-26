@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Личный сайт it web kz - начинающий программист и 3D аниматор из Казахстана">
+  <meta name="robots" content="index, follow">
+  <title>Welcome to Home</title>
+  <link rel="stylesheet" href="home/stylse.css">
+  <link rel="icon" href="wth.ico">
+</head>
+
+<body>
+
+  <h1 class="Welcome">Welcome to home<span class="version">1.4Beta</span></h1>
+
+  <label class="bmb">
+    <input type="checkbox" hidden>
+    <img src="../img/them. img.png" id="themeToggle">
+  </label>
+    
+  
+  <div class="buttongroup">
+    <button class="open-btn btn" onclick="ide()">IDE</button>
+    <button class="open-btn btn" data-target="modal-2">Програмирования</button>
+    <button class="open-btn btn" data-target="modal-3">3.2D/Anime</button>
+    <button class="btn" onclick="plus()">☆</button>
+    <button class="open-btn btn" onclick="game()">Игры</button>
+    <div id="clock" class="nt"></div>
+    <div id="calen" class="nt"></div>
+  </div>
+
+  <!-- Модальное окно 2 -->
+  <dialog id="modal-2">
+    <button class="close-btn">x</button>
+    <h2 class="namewindow">Програмирования</h2>
+    <a href="program/program az.html" class="e"><button type="button" class="buttonmodel">Языки програмирования</button></a>
+    <br>
+    <a href="program/progmist.html" class="e"><button type="button" class="buttonmodel">Программисты</button></a>
+  </dialog>
+
+  <!-- Модальное окно 3 -->
+  <dialog id="modal-3">
+    <button class="close-btn">x</button>
+    <h2 class="namewindow">3.2D/Anime</h2>
+    <a href="3D2D/3D.2D.html" class="e"><button type="button" class="buttonmodel">Описания 3-2D/Anime</button></a>
+    <br>
+    <a href="3D2D/TOP10STD.html" class="e"><button type="button" class="buttonmodel">Топ 10 студий</button></a>
+    <br>
+    <a href="3D2D/Photaint.html" class="e"><button type="button" class="buttonmodel">Photaint</button></a>
+  </dialog>
+
+  
+
+
+  <h1 class="opisaniesaita">Welcome to Home - это сайт созданный для программистов и всех тех, кто интересуется дизайном. 
+    Здесь можно изучать языки <a class="e" href="../program/progmist.html">программирования</a>, а также создавать простые программы во вкладке <a class="e" href="../program/program az.html">IDE</a>. 
+    Кроме того, на сайте есть раздел <a class="e" href="../game/minigames.html">Mini Games</a>, где можно играть в мини-игры и отдыхать, а во вкладке <a class="e" href="3D2D/Photaint.html">Photaint</a> можно рисовать и редактировать изображения.
+    Также есть и маленькие но полезные функции по типу переключения темы и стреклки которая при нажатии на нее она возращает вас в начало страницы.
+    <br>
+    <div class="element"></div>
+    От автора: «Всем привет я it web jp — я являюсь программистом, блогером и 3D-моделлером, а также создателем и разработчиком этого сайта. 
+    Я создал Welcome to Home, чтобы объединить хобби многих людей, программирование, творчество и развлечения в одном месте. 
+    <br>
+    Также я основал сообщество для программистов под названием <a class="e" href="https://t.me/welconetohome">Web Team</a>, где люди, увлечённые IT и разработкой, могут делиться знаниями, обмениваться опытом и развиваться вместе».</h1>
+
+    <header>
+      
+      <footer class="social-footer">
+
+    <div class="social-links">
+
+        <a href="https://youtube.com/@itwebkz?si=9Liscxt6DdZabl_r" class="social-icon youtube" aria-label="YouTube">
+            <svg viewBox="0 0 24 24">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.9V8.1l6.5 3.9-6.5 3.9z"/>
+            </svg>
+        </a>
+
+        <a href="#" class="social-icon tiktok" aria-label="TikTok">
+            <svg viewBox="0 0 24 24">
+                <path d="M19.6 7.1a5.5 5.5 0 0 1-3.3-1.1A5.6 5.6 0 0 1 15 2.7h-3.4v13.1a2.5 2.5 0 1 1-2.5-2.5c.3 0 .7.1 1 .2v-3.5a6 6 0 0 0-1-.1 5.9 5.9 0 1 0 5.9 5.9V9.2a9 9 0 0 0 4.6 1.3V7.1z"/>
+            </svg>
+        </a>
+
+        <a href="https://t.me/itwebkztg" class="social-icon telegram" aria-label="Telegram">
+            <svg viewBox="0 0 24 24">
+                <path d="M21.9 3.1 2.6 10.5c-1.3.5-1.3 1.2-.2 1.5l4.9 1.5 1.9 5.9c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.4-2.3 5 3.7c.9.5 1.6.2 1.8-.9l3.2-15.1c.3-1.4-.5-2-1.5-1.6zM8.1 13.2l10.9-6.9c.5-.3 1-.1.6.2l-8.9 8-.3 3.1-1.4-4.4-3.4-1.1 2.5-.9z"/>
+            </svg>
+        </a>
+
+        <a href="https://x.com/itwebkz?t=-dKkhsbyLbWMshZhu8Tr0A&s=09" class="social-icon twitter" aria-label="X (Twitter)">
+          <svg viewBox="0 0 24 24">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817-5.964 6.817H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/>
+          </svg>
+        </a>
+
+       </div>
+
+   </footer>
+
+
+      <h2 class="copy">&copycopy 2025-2026</h2>
+    </header>
+
+  <script src="home/scripth.js"></script>
+
+</body>
+</html>

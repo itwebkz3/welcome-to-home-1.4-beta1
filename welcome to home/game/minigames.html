@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Home</title>
+  <link rel="stylesheet" href="game.css">
+  <link rel="icon" href="../wth.ico">
+</head>
+
+<body>
+
+   <header>
+        <div class="logo" onclick="home()">Mini<span>Games.<span style="font-size: 15px;">Wh1.4Beta</span></span></div>
+        
+        <label class="bmb">
+          <input type="checkbox" hidden>
+          <img src="../img/them. img.png" id="themeToggle">
+        </label>
+    </header>
+
+  <br>
+  <br>
+  <br>
+  <br>
+
+<div class="pl10group">
+  <div class="container" onclick="game1()">
+    <h2 style="font-family: Arial, Helvetica, sans-serif;">Лови подарки</h2>
+    <img src="../img/cover.png" width="200px" height="190px">
+    <h4 style="font-family: monospace;">Управляйте санками, ловите подарки и уворачивайтесь от бомб. Если вы не увернулись три раза то игра начинаеться заново.</h4>
+  </div>
+
+  <div class="container" onclick="game2()">
+    <h2 style="font-family: Arial, Helvetica, sans-serif;">Змейка</h2>
+    <img src="../img/snake-logo.png" width="200px" height="190px">
+    <h4 style="font-family: monospace;">Собирайте яблоки и растите. Чем длиннее змейка, тем выше скорость. Не врезайтесь в стены и в собственный хвост. Управление стрелками или свайпом.</h4>
+  </div>
+
+  <div class="container" onclick="game3()">
+    <h2 style="font-family: Arial, Helvetica, sans-serif;">Найди пару</h2>
+    <img src="../img/pairs-logo.png" width="200px" height="190px">
+    <h4 style="font-family: monospace;">Открывайте по две карточки и находите одинаковые фрукты. Соберите все восемь пар за как можно меньшее число ходов.</h4>
+  </div>
+</div>
+
+  <button onclick="home()" class="buttonmenu">Menu</button>
+
+  <div class="go-back">▲</div>
+  
+  <script src="game.js"></script>
+
+
+</body>
+</html>

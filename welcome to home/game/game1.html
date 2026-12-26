@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лови подарки</title>
+<link rel="icon" href="../wth.ico">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #0b1d3a;
+    color: #fff;
+    font-family: system-ui, sans-serif;
+  }
+  #panel { display: flex; gap: 24px; font-size: 20px; }
+  #game {
+    position: relative;
+    width: min(400px, 95vw);
+    height: min(560px, 75vh);
+    overflow: hidden;
+    border: 3px solid #fff;
+    border-radius: 16px;
+    background: linear-gradient(#142d5c, #3a6ea5);
+    touch-action: none;
+    user-select: none;
+  }
+  #player, .item { position: absolute; font-size: 40px; line-height: 50px; width: 50px; height: 50px; text-align: center; }
+  #player { bottom: 8px; }
+  #screen {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 20px;
+    text-align: center;
+    background: rgba(0, 0, 0, .6);
+  }
+  #screen.hidden { display: none; }
+  button {
+    padding: 12px 32px;
+    font-size: 18px;
+    border: 0;
+    border-radius: 30px;
+    background: #e63946;
+    color: #fff;
+    cursor: pointer;
+  }
+  button:hover { background: #ff5662; }
+</style>
+</head>
+<body>
+  <h1>🎄 Лови подарки</h1>
+  <div id="panel">
+    <div>Очки: <b id="score">0</b></div>
+    <div>Жизни: <b id="lives">❤️❤️❤️</b></div>
+    <div>Рекорд: <b id="best">0</b></div>
+  </div>
+
+  <div id="game">
+    <div id="player">🛷</div>
+    <div id="screen">
+      <h2 id="title">Готовы?</h2>
+      <p id="text">Ловите 🎁 и уворачивайтесь от 💣<br>Управление: стрелки, мышь или палец</p>
+      <button id="start">Играть</button>
+    </div>
+  </div>
+
+  <button onclick="home()" class="buttonmenu">Menu</button>
+
+<script>
+
+function home()
+{
+    window.location.href="minigames.html";
+}
+
+  const $ = id => document.getElementById(id);
+  const game = $('game'), player = $('player'), screen_ = $('screen');
+  const SIZE = 50;
+
+  let x, score, lives, items, spawnTimer, lastTime;
+  let running = false;
+  let best = 0;
+  try { best = Number(localStorage.getItem('giftBest')) || 0; } catch (e) {}
+  $('best').textContent = best;
+
+  const keys = {};
+  addEventListener('keydown', e => {
+    keys[e.key] = true;
+    if (e.key.startsWith('Arrow')) e.preventDefault();
+  });
+  addEventListener('keyup', e => keys[e.key] = false);
+
+  function followPointer(e) {
+    if (!running) return;
+    const rect = game.getBoundingClientRect();
+    x = e.clientX - rect.left - game.clientLeft - SIZE / 2;
+  }
+  game.addEventListener('pointermove', followPointer);
+  game.addEventListener('pointerdown', followPointer);
+
+  function updatePanel() {
+    $('score').textContent = score;
+    $('lives').textContent = '❤️'.repeat(lives) || '💔';
+    $('best').textContent = best;
+  }
+
+  function start() {
+    document.querySelectorAll('.item').forEach(el => el.remove());
+    x = (game.clientWidth - SIZE) / 2;
+    score = 0;
+    lives = 3;
+    items = [];
+    spawnTimer = 0;
+    lastTime = performance.now();
+    running = true;
+    screen_.classList.add('hidden');
+    $('start').blur();
+    updatePanel();
+    requestAnimationFrame(loop);
+  }
+
+  function spawn() {
+    const el = document.createElement('div');
+    const bomb = Math.random() < 0.25;
+    el.className = 'item';
+    el.textContent = bomb ? '💣' : '🎁';
+    game.insertBefore(el, screen_);
+    items.push({ el, bomb, x: Math.random() * (game.clientWidth - SIZE), y: -SIZE });
+  }
+
+  function loop(now) {
+    if (!running) return;
+    const dt = Math.max(0, Math.min((now - lastTime) / 1000, 0.05));
+    lastTime = now;
+
+    // движение игрока
+    if (keys.ArrowLeft) x -= 350 * dt;
+    if (keys.ArrowRight) x += 350 * dt;
+    x = Math.max(0, Math.min(x, game.clientWidth - SIZE));
+    player.style.left = x + 'px';
+
+    // новые предметы
+    spawnTimer -= dt;
+    if (spawnTimer <= 0) {
+      spawn();
+      spawnTimer = Math.max(0.35, 1 - score * 0.02);
+    }
+
+    // падение и столкновения
+    const speed = 150 + score * 6;
+    const playerY = game.clientHeight - SIZE - 8;
+
+    items = items.filter(item => {
+      item.y += speed * dt;
+      item.el.style.left = item.x + 'px';
+      item.el.style.top = item.y + 'px';
+
+      const caught = Math.abs(item.x - x) < 40 && Math.abs(item.y - playerY) < 30;
+      const missed = item.y > game.clientHeight;
+      if (!caught && !missed) return true;
+
+      if (caught && !item.bomb) score++;
+      else if (caught && item.bomb) lives--;
+      else if (missed && !item.bomb) lives--;
+
+      lives = Math.max(0, lives);
+      item.el.remove();
+      return false;
+    });
+
+    updatePanel();
+    if (lives === 0) return gameOver();
+    requestAnimationFrame(loop);
+  }
+
+  function gameOver() {
+    running = false;
+    if (score > best) {
+      best = score;
+      try { localStorage.setItem('giftBest', best); } catch (e) {}
+    }
+    updatePanel();
+    $('title').textContent = 'Игра окончена';
+    $('text').textContent = 'Ваш счёт: ' + score;
+    $('start').textContent = 'Ещё раз';
+    screen_.classList.remove('hidden');
+  }
+
+  $('start').addEventListener('click', start);
+  player.style.left = 'calc(50% - 25px)';
+</script>
+</body>
+</html>

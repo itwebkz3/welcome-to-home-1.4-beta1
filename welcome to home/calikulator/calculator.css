@@ -1,0 +1,380 @@
+:root {
+  --bg-color: white;
+  --text-color: black;
+  --button-bg: white;
+  --butt0n-color: black;
+}
+
+.dark-theme {
+  --bg-color: #121212;
+  --text-color: white;
+  --button-bg: #121212;
+  --butt0n-color: white;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: 0.3s;
+}
+
+.bmb{
+    width: 55px;
+    height: 50px;
+    position: absolute;
+    top: 40px;
+    right: 150px;
+    border: solid;
+    border-radius: 10px;
+    background-color: white;
+    transition: transform 0.3s ease;
+
+    background-color: var(--button-bg);
+    color: var(--button-color);
+}
+
+.bmb:hover {
+    transition: 0.3s ease;
+    background-color: grey;
+    transform: scale(1.1);
+}
+
+.Welcome{
+    border: solid;
+    border-radius: 10px;
+    font-size: 50px;
+    font-family: Arial, sans-serif;
+}
+
+.version {
+  position: absolute;
+  top: 55px;
+  right: 20px; 
+}
+
+header {
+    height: 70px;
+    background: black;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    border-bottom: 1px solid #ddd;
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+
+    background-color: var(--pole-color);
+}
+
+ .social-icon {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #181818;
+    color: white;
+
+    text-decoration: none;
+
+    transition: transform 0.3s ease;
+
+    background-color: var(--button-bg);
+    color: var(--button-color);
+}
+
+.social-icon svg {
+    width: 27px;
+    height: 27px;
+
+    fill: currentColor;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: row; /* в один ряд */
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.copy {
+    position: absolute;
+    bottom: 1px; 
+    right: 20px; 
+    color: white;
+
+    color: var(--button-bg);
+}
+
+.calculator{
+    width: 400px;
+    height: 670px;
+    background-color: white;
+    margin: 150px auto;
+    border: solid 5px;
+    border-radius: 20px;
+    padding: 10px;
+
+    background-color: var(--bg-color);
+}
+
+.display{
+    color: black;
+    font-size: 70px;
+    text-align: end;
+    padding-top: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    scrollbar-width: thin;
+
+    color: var(--text-color);
+}
+
+.buttons{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.button{
+    border: none;
+    color: black;
+    border-radius: 10px;
+    padding: 28px 30px;
+    width: 22%;
+    margin: 10px 6px; 
+    font-size: 30px;
+    background-color: white;
+    border: solid;
+    border-radius: 30px;
+
+    background-color: var(--button-bg);
+    color: var(--button-color);
+}
+
+.button:hover {
+    transition: 0.3s ease;
+    background-color: grey;
+    transform: scale(1.1);
+}
+
+.buttonhome{
+    font-size: 30px;
+    position: absolute;
+    bottom: 15px; 
+    right: 20px;
+    border: solid;
+    border-radius: 20px;
+    background-color: white;
+    transition: transform 0.3s ease;
+
+    background-color: var(--button-bg);
+    color: var(--button-color);
+}
+
+.buttonhome:hover {
+    background-color: gray;
+    transition: 0.3s ease;
+    transform: scale(1.1);
+}
+
+@media (max-width: 600px) {
+
+    body {
+        margin: 0;
+        overflow-x: hidden;
+    }
+
+
+    /* ===== Заголовок ===== */
+
+    .Welcome {
+        font-size: 30px;
+        text-align: center;
+
+        width: 100%;
+        box-sizing: border-box;
+
+        margin: 10px 0;
+    }
+
+
+    /* ===== Версия ===== */
+
+    .version {
+        position: static;
+
+        text-align: center;
+        font-size: 14px;
+
+        margin: 5px 0;
+    }
+
+
+   .bmb {
+        position: fixed;
+
+        top: auto;
+        bottom: 70px;
+        right: 15px;
+
+        width: 50px;
+        height: 50px;
+
+        z-index: 999;
+
+        border: 2px solid;
+        border-radius: 10px;
+
+        background-color: var(--button-bg);
+        color: var(--button-color);
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        box-sizing: border-box;
+    }
+
+
+    /* ===== КАЛЬКУЛЯТОР ===== */
+
+    .calculator {
+        width: calc(100% - 20px);
+        max-width: 400px;
+
+        height: auto;
+        min-height: 0;
+
+        margin: 30px auto;
+
+        padding: 10px;
+
+        box-sizing: border-box;
+
+        border: solid 4px;
+        border-radius: 20px;
+    }
+
+
+    /* ===== ЭКРАН ===== */
+
+    .display {
+        width: 100%;
+
+        box-sizing: border-box;
+
+        font-size: clamp(35px, 12vw, 70px);
+
+        text-align: right;
+
+        padding: 15px 5px;
+
+        overflow: hidden;
+        white-space: nowrap;
+    }
+
+
+    /* ===== КНОПКИ ===== */
+
+    .buttons {
+        display: grid;
+
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 8px;
+
+        width: 100%;
+    }
+
+
+    .button {
+        width: 100%;
+
+        margin: 0;
+
+        padding: 15px 5px;
+
+        box-sizing: border-box;
+
+        font-size: clamp(20px, 7vw, 30px);
+
+        border: solid 2px;
+        border-radius: 10px;
+
+        min-height: 60px;
+    }
+
+
+    /* ===== HOME ===== */
+
+    .buttonhome {
+        position: static;
+
+        display: block;
+
+        width: calc(100% - 20px);
+
+        max-width: 400px;
+
+        margin: 15px auto;
+
+        box-sizing: border-box;
+
+        font-size: 24px;
+
+        padding: 8px;
+    }
+}
+
+
+/* =========================
+   📱 МАЛЕНЬКИЙ ТЕЛЕФОН
+   ========================= */
+
+@media (max-width: 380px) {
+
+    .calculator {
+        width: calc(100% - 12px);
+
+        padding: 7px;
+
+        margin-top: 20px;
+    }
+
+
+    .display {
+        font-size: 35px;
+        padding: 10px 3px;
+    }
+
+
+    .buttons {
+        gap: 5px;
+    }
+
+
+    .button {
+        min-height: 55px;
+
+        padding: 10px 3px;
+
+        font-size: 20px;
+    }
+
+
+    .buttonhome {
+        font-size: 20px;
+    }
+}

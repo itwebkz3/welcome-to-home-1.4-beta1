@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Welcome to Home</title>
+<link rel="stylesheet" href="IDE.CSS">
+<link rel="icon" href="../wth.ico">
+</head>
+
+<body>
+
+<div class="app">
+  <h1 class="Welcome" onclick="home()">Welcome to home<span class="version">1.4Beta</span></h1>
+
+  <label class="bmb">
+    <input type="checkbox" hidden>
+    <img src="../img/them. img.png" id="themeToggle">
+  </label>
+
+  <div class="bar">
+    <select id="lang" aria-label="Язык" style="border: solid; border-radius: 10px;">
+      <option value="python">Python</option>
+      <option value="c">C</option>
+      <option value="cpp">C++</option>
+    </select>
+    <button id="runBtn" type="button" class="play">Запустить</button>
+    <button id="clearBtn" type="button" class="play">Очистить вывод</button>
+    <span class="status" id="status">Готов</span>
+  </div>
+
+  <div class="grid">
+    <div class="left">
+      <div class="box" style="border: solid; border-radius: 10px;">
+        <h2>Код</h2>
+        <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"></textarea>
+      </div>
+      <div class="box" style="border: solid; border-radius: 10px;">
+        <h2>Ввод (stdin) — по одной строке на каждый input / scanf / cin</h2>
+        <textarea id="stdin" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"></textarea>
+      </div>
+    </div>
+    <div class="box" style="border: solid; border-radius: 10px;">
+      <h2>Вывод</h2>
+      <pre id="out"></pre>
+    </div>
+  </div>
+
+  <p class="hint">
+    Код выполняется только по нажатию на «Запустить». Python работает прямо в браузере (Pyodide, при первом запуске
+    загружается ~10 МБ). C и C++ компилируются на сервере Judge0 CE, нужен интернет; у бесплатного сервиса есть
+    лимиты по времени и числу запросов.
+  </p>
+</div>
+
+  <script src="IDE.JS"></script>
+</body>
+</html>

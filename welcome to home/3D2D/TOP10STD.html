@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Home</title>
+  <link rel="stylesheet" href="32d.css">
+  <link rel="icon" href="../wth.ico">
+</head>
+
+<body>
+
+ <div class="Welcome">
+    <h1 onclick="home()">Welcome to home<span style="font-size: 25px;">1.4Beta</span></h1>
+
+    <span>
+      <button class="bmb" id="themeToggle"><img src="../img/them. img.png" width="43px" height="45px"></button>
+    </span>
+  </div>
+
+<div class="pl10group">
+
+  <div class="pl10column">
+    <h1 class="pl10title">10 студий 3D:</h1>
+    <ul class="catalogprogramm">
+      <li><a href="#1" onclick="document.getElementById('1').style.display='block'" class="e">1. Pixar</a></li>
+      <div class="element"></div>
+      <li><a href="#2" onclick="document.getElementById('2').style.display='block'" class="e">2. Glitch</a></li>
+      <div class="element"></div>
+      <li><a href="#3" onclick="document.getElementById('3').style.display='block'" class="e">3. DreamWorks</a></li>
+      <div class="element"></div>
+      <li><a href="#4" onclick="document.getElementById('4').style.display='block'" class="e">4. Illumination</a></li>
+      <div class="element"></div>
+      <li><a href="#5" onclick="document.getElementById('5').style.display='block'" class="e">5. Mikros Animation</a></li>
+      <div class="element"></div>
+      <li><a href="#6" onclick="document.getElementById('6').style.display='block'" class="e">6. Blue sky</a></li>
+      <div class="element"></div>
+      <li><a href="#7" onclick="document.getElementById('7').style.display='block'" class="e">7. Sony Pictures Animation</a></li>
+      <div class="element"></div>
+      <li><a href="#8" onclick="document.getElementById('8').style.display='block'" class="e">8. Animaccord</a></li>
+      <div class="element"></div>
+      <li><a href="#9" onclick="document.getElementById('9').style.display='block'" class="e">9. Animal logic</a></li>
+      <div class="element"></div>
+      <li><a href="#10" onclick="document.getElementById('10').style.display='block'" class="e">10. Disney</a></li>
+    </ul>
+  </div>
+
+   <div class="pl10column">
+    <h1 class="pl10title">10 студий 2D:</h1>
+    <ul class="catalogprogramm">
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">1. Disney</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">2. Nickelodeon</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">3. Cartoon Network</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">4. Glitch</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">5. Studio Mir</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">6. Studio 100</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">7. Warner Bros</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">8. Рики</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">9. Filmation</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">10. Frederator Studios</a></li>
+    </ul>
+  </div>
+
+   <div class="pl10column">
+    <h1 class="pl10title">10 студий Anime:</h1>
+    <ul class="catalogprogramm">
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">1. Kyoto Animation</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">2. Toei Animation</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">3. Studio Ghibli</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">4. MAPPA</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">5. ufotable</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">6. Studio Pierrot</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">7. WIT Studio</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">8. Madhouse</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">9. Shin-Ei Animation</a></li>
+      <div class="element"></div>
+      <li><a href="#11" onclick="document.getElementById('11').style.display='block'" class="e">10. CloverWorks</a></li>
+    </ul>
+  </div>
+
+</div>
+
+  <div class="slider" id="slider">
+    <span class="close">&times;</span>
+
+    <button class="prev">&#10094;</button>
+
+    <img id="slider-image" src="" alt="">
+
+    <button class="next">&#10095;</button>
+  </div>
+
+  <article class="myArticle">
+  <div id="1" class="person">
+  <h1 style="font-family: Arial, sans-serif;">Pixar</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text1">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text1">
+    <h1 style="font-size: 25px;">
+      Pixar - американская студия компьютерной анимации, известная своими рецензентски и коммерчески успешными компьютерными анимационными фильмами. 
+      Базируется в Эмеривилле, штат Калифорния. 
+      С 2006 года Pixar является дочерней компанией Walt Disney Studios, подразделения Disney Entertainment, которое принадлежит The Walt Disney Company.
+      Компания Pixar выпустила 31 полнометражный фильм, начиная с мультфильма «История игрушек» (1995), который стал первым полностью компьютерно-анимированным полнометражным фильмом в истории; последним был выпущен мультфильм «История игрушек 5» (2026). 
+      Студия также выпустила множество короткометражных фильмов. 
+      По состоянию на июль 2019 года полнометражные фильмы студии заработали в мировом прокате около 14 миллиардов долларов, при средних мировых сборах в 680 миллионов долларов на фильм.
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  <article class="myArticle">
+  <div id="2" class="person">
+  <h1 style="font-family: Arial, sans-serif;">Glitch</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text2">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text2">
+    <h1 style="font-size: 25px;">
+      Glitch - австралийская компьютерная анимационная инди-студия со штаб-квартирой в Сиднее, Новый Южный Уэльс. 
+      Студия была основана в 2017 году братьями Лердвичагулами — продюсером Кевином и мультипликатором Люком, который также известен как создатель скетч-комедийного веб-сериала в стиле машинимы SMG4.
+      Glitch известна тем, что самостоятельно производит и финансирует анимационные веб-сериалы, такие как «SMG4», «Meta Runner», «Дроны-убийцы», «Удивительный цифровой цирк», «Ослепительный район», «Рыцари Гвиневры» и «Геймовёрс», которые продолжали публиковаться на YouTube-канале GLITCH. 
+      Удивительный цифровой цирк стал онлайн-феноменом, и на момент 28 марта 2026 года пилотный выпуск набрал более 417 миллионов просмотров. 
+      Компания была включена в список Forbes 30 Under 30 в области СМИ, маркетинга и рекламы в 2023 году.
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  <article class="myArticle">
+  <div id="3" class="person">
+  <h1 style="font-family: Arial, sans-serif;">DreamWorks</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text3">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text3">
+    <h1 style="font-size: 25px;">
+      DreamWorks - американская киностудия, занимающаяся производством полнометражных и короткометражных анимационных фильмов. 
+      В общей сложности компания выпустила 51 полнометражный мультфильм, среди которых культовые франшизы «Шрек», «Мадагаскар», «Кунг-фу панда» и «Как приручить дракона». 
+      С 2013 года подписано соглашение об эксклюзивной дистрибуции с кинокомпанией 20th Century Fox, сделка истекла в 2017 году.
+      С 2004 года студия выпускает только мультфильмы, выполненные с помощью компьютерной анимации. С 2010 года студия выпускает всю свою продукцию в формате 3D.
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  <article class="myArticle">
+  <div id="4" class="person">
+  <h1 style="font-family: Arial, sans-serif;">Illumination</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text4">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text4">
+    <h1 style="font-size: 25px;">
+      Illumination - американская анимационная киностудия, основанная Крисом Меледандри в 2007 году и принадлежащая Universal Pictures, подразделению NBCUniversal, которое само является подразделением Comcast. 
+      Меледандри производит фильмы, а Universal занимается финансированием и дистрибуцией. 
+      Студия наиболее известна по франшизам «Гадкий я», «Тайная жизнь домашних животных» и «Зверопой».
+      На данный момент студия выпустила 16 полнометражных мультфильмов со средними кассовыми сборами в 695,8 млн $. 
+      Самый кассовый фильм студии «Братья Супер Марио в кино» собрал по всему миру 1,358 млрд $, что является третьим лучшим результатом среди мультфильмов, уступая «Холодному сердцу 2» от Walt Disney Animation Studios (1,453 млрд $) и «Головоломке 2» (1,5 млрд $). 
+      Также рубеж в 1 млрд $ удалось преодолеть лентам «Гадкий я 3» (1,03 млрд $) и «Миньоны» (1,15 млрд $).
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  <article class="myArticle">
+  <div id="5" class="person">
+  <h1 style="font-family: Arial, sans-serif;">Mikros Animation</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text5">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text5">
+    <h1 style="font-size: 25px;">
+      Mikros Animation - французская производственная компания , специализирующаяся на создании цифровых визуальных эффектов, постпродакшене и анимации.
+      Имея студии в Париже, Лондоне и Монреале, компания была приобретена компанией Technicolor SA в 2015 году у своего предыдущего владельца Mediacontech.
+      После объединения компаний Technicolor Animation Productions и Technicolor Animation, компания начала заниматься производством и предоставлением анимационных услуг для телевизионных шоу.
+      В 2025 году Rodeo FX приобрела Mikros Animation.
+      Приобретенные Rodeo FX активы включали ее бренд и операции в Париже и Монреале, но не ее телевизионное подразделение и французские интеллектуальные собственности, а также ее студии в Лондоне, Брюсселе и Льеже. OuiDo! Productions приобрела телевизионные интеллектуальные собственности и телевизионный и интеллектуальный бизнес Mikros Animation во Франции.
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  <article class="myArticle">
+  <div id="6" class="person">
+  <h1 style="font-family: Arial, sans-serif;">Blue sky</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text6">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text6">
+    <h1 style="font-size: 25px;">
+      Blue sky - американская мультипликационная студия. 
+      Наиболее известные полнометражные анимационные фильмы студии Blue Sky Studios: франшиза «Ледниковый период», «Рио» и «Рио 2», «Роботы», «Хортон» и другими работами.
+      В 1997 году студия была приобретена компанией 20th Century Fox, и объединена со студией VIFX в Лос-Анджелесе. 
+      Началась работа над созданиями визуальных эффектов для фильмов, однако, когда VIFX была продана студии Rhythm & Hues Studios, Blue Sky снова сосредоточила свою работу на анимационных фильмах. 
+      5 января 2009 года штаб-квартира студии переехала из Нью-Йорка в Гринвич, штата Коннектикут. 
+      К 75-летию кинокомпании Двадцатый Век Фокс студия Blue Sky разработала новый логотип компании, с дополнительными прожекторами и пальмами. 
+      Новый логотип впервые был представлен в фильме «Аватар».
+      14 декабря 2017 года компания Дисней официально подтвердила своё приобретение основных активов 21st Century Fox, в том числе и Blue Sky, что делает её сестринской студией с Pixar и WDFA.
+      В феврале 2021 года The Walt Disney Company объявила, что Blue Sky Studios будет упразднена в апреле. 
+      Окончательно студия прекратила существование 10 апреля 2021 года.
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  <article class="myArticle">
+  <div id="7" class="person">
+  <h1 style="font-family: Arial, sans-serif;">Sony Pictures Animation</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text7">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text7">
+    <h1 style="font-size: 25px;">
+      Sony Pictures Animation - американская анимационная студия, принадлежащая Sony Pictures Entertainment через их подразделение Motion Picture Group и основанная 9 мая 2002 года. 
+      Мультфильмы и фильмы студии распространяются по всему миру компанией Sony Pictures Releasing под своим лейблом Columbia Pictures, в то время как все прямые видео-релизы выпускаются компанией Sony Pictures Home Entertainment.
+      Первый фильм производства Sony Pictures Animation, «Сезон охоты», был выпущен 29 сентября 2006 года. 
+      Последним релизом студии на данный момент стал мультфильм «GOAT: Мечтай по-крупному», который вышел 13 февраля 2026 года. 
+      Среди готовящихся к выходу проект — «Человек-паук: За пределами вселенных», дата выхода которого намечена на июнь 2027 года.
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  <article class="myArticle">
+  <div id="8" class="person">
+  <h1 style="font-family: Arial, sans-serif;">Animaccord</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text8">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text8">
+    <h1 style="font-size: 25px;">
+      Animaccord - анимационная студия. 
+      Студия известна мультсериалом «Маша и Медведь».
+      В конце 2007 года Дмитрий Ловейко познакомился с Олегом Кузовковым, который после работы 3D-аниматором в США приехал в Россию со своим анимационным проектом и искал финансирование. 
+      После этой встречи появилась студия.
+      В феврале 2015 года на саммите Kidscreen в Майами студия получила награду Kidscreen Award за лучшую анимацию в категории «Творческие таланты» за мультсериал «Маша и Медведь».
+      Несколько месяцев спустя, в октябре, студия была названа 6-й лучшей продюсерской компанией по версии журнала Kidscreen.
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  <article class="myArticle">
+  <div id="9" class="person">
+  <h1 style="font-family: Arial, sans-serif;">Animal logic</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text9">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text9">
+    <h1 style="font-size: 25px;">
+      Animal logic - австралийская цифровая студия визуальных эффектов и компьютерной анимации, базировавшаяся в студиях Disney в Сиднее, Новый Южный Уэльс, Ванкувере, Британская Колумбия, Канада, и на ранчо Райдбэк в Лос-Анджелесе, Калифорния, США. 
+      Основанная в 1991 году, Animal Logic создавала визуальные эффекты и анимацию для таких полнометражных фильмов, как получивший премию «Оскар» «Счастливые ноги», «Легенда о стражах: Совы Га'Хула», «Прогулка с динозаврами 3D», «Лего Фильм» и «Питер Кролик». 
+      Компания также была отмечена за свою работу в качестве ведущего поставщика визуальных эффектов для фильма База Лурмана «Великий Гэтсби», который получил награду «Выдающиеся достижения в области визуальных эффектов» на 3-й церемонии вручения наград AACTA. 
+      В 2018 году Питер Кролик был удостоен ряда наград, включая премию AACTA за лучшие визуальные эффекты или анимацию и премии Австралийской гильдии художников-постановщиков (APDG) в категориях «Дизайн визуальных эффектов и рисование», «Концептуальная иллюстрация и концептуальные модели для экрана». 
+      Совсем недавно компания работала над фильмами Warner Animation Group «Лего Фильм 2: Вторая часть» и Marvel Studios « Капитан Марвел». 
+      Отдел анимации и спецэффектов Animal Logic был приобретен Netflix в 2022 году, и новая компания получила название Netflix Animation Studios в Сиднее и Ванкувере.
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  <article class="myArticle">
+  <div id="10" class="person">
+  <h1 style="font-family: Arial, sans-serif;">Disney</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text10">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text10">
+    <h1 style="font-size: 25px;">
+      Disney - транснациональная медиакорпорация. Штаб-квартира располагается в комплексе Walt Disney Studios в городе Бербанк (Калифорния, США).
+      Компания Disney была основана 16 октября 1923 года братьями Уолтом и Роем Диснеями как Disney Brothers Studio; она также работала под названиями Walt Disney Studio и Walt Disney Productions, прежде чем в 1986 году окончательно сменить название на The Walt Disney Company. 
+      Уже на раннем этапе компания зарекомендовала себя как лидер американской анимационной индустрии, создав популярного персонажа Микки Мауса.
+      С 1980-х годов Disney создавала и приобретала компании в различных направлениях индустрии развлечений. 
+      Компания наиболее известна своей группой киностудий Walt Disney Studios, в которую входят Walt Disney Pictures, Walt Disney Animation Studios, Pixar, Marvel Studios, Lucasfilm, 20th Century Studios, Disneynature, а также сетью парков аттракционов «Диснейленд», театральной компанией Disney Theatrical Group, телеканалами ABC, ESPN, FX и National Geographic.
+      Главными конкурентами корпорации The Walt Disney Company на современном медиарынке выступают такие крупнейшие медиаконгломераты, как Skydance Corporation, Sony, Netflix и Comcast.
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  <article class="myArticle">
+  <div id="11" class="person">
+  <h1 style="font-family: Arial, sans-serif;">NONE</h1>
+  <div class="border">
+  <button class="copyBtn btn" data-target="text11">C</button>
+  <button class="moveBtn btn" style="position: absolute; right: 45px;">+</button>
+  <button class="removeBtn btn" style="position: absolute; right: 15px;">-</button>
+  <div class="element"></div>
+  <span id="text11">
+    <h1 style="font-size: 25px; color: red;">
+     SORRY NO TEXT:WH:1.4:ERROR:ITWEBJP
+    </h1>
+  </span>
+  </div>
+  <div class="img">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <br>
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+    <img class="imgone preview photo" src="../img/thumb-1920-423529.jpg">
+  </div>
+  </div>
+  </article>
+
+  
+  <button onclick="home()" class="buttonmenu">Home</button>
+
+  <div class="go-back">▲</div>
+  
+  <script src="32d.js"></script>
+
+</body>
+</html>
